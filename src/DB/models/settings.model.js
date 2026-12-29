@@ -7,28 +7,27 @@ const CompanyInfoSchema = new mongoose.Schema({
     },
     taxNumber : {
         type : String,
-        required : true,
+        default: "",
     },
     commercialRegister:{
         type : String,
-        required : true,
-
+        default: "",
     },
     mainActivity : {
         type : String,
-        required: true
+        default: ""
     },
     email : {
         type : String,
-        required: true
+        default: ""
     },
     phoneNumber : {
         type : String,
-        required : true
+        default: ""
     },
     address:{
         type : String,
-        required : true
+        default: ""
     },
     logoUrl :{
         type :String
